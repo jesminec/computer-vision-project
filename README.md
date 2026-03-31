@@ -7,7 +7,7 @@
 ## 📁 Project Structure
 
 ```
-computer-vision-project/
+face-recognition-vggface-pca-svm/
 │
 ├── computer_vision_jesmine.ipynb       # Main Jupyter Notebook
 ├── computer_vision_jesmine.html        # HTML export of the notebook
